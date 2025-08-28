@@ -1,7 +1,8 @@
 from google import genai
-
+from dotenv import load_dotenv
+load_dotenv()
 client = genai.Client(
-    gemini_api = 'AIzaSyColz2oB70imwM-y5lILuL0WFjAE5Q8iEY'
+    gemini_api =("GEMINI_API_KEY")
 )
 
 response = client.models.generate_content(
